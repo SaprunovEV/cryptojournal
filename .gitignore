@@ -42,3 +42,8 @@ out/
 !.env.example
 *.log
 .DS_Store
+
+### Docker / local data ###
+pgdata/
+infra/pgdata/
+infra/docker-compose.override.yml
