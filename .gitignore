@@ -36,7 +36,9 @@ out/
 ### VS Code ###
 .vscode/
 
+### Secrets ###
 .env
 .env.*
+!.env.example
 *.log
 .DS_Store
