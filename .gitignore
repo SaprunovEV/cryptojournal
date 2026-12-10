@@ -47,3 +47,4 @@ out/
 pgdata/
 infra/pgdata/
 infra/docker-compose.override.yml
+/infra/docker-compose.yml
